@@ -9,7 +9,7 @@
 `Restart: 06:00 - 10:00 - 14:00 - 18:00 - 22:00 - 02:00`
 * [Modliste](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Mod-Liste)
 * [Regeln](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Regeln)
-* [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
+* [Herstellung](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Herstellung)
 * [SimpleBase](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Simple-Base)
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen-Zero-Dawn)
 * [Ränge](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Ränge-ZeroDawn)
