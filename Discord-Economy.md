@@ -15,11 +15,6 @@ Ihr könnt folgendes in dem Shop für den jeweiligen Server erwerben
 Aufgrund des nicht vorhandenseins eines Admin Tools, kann ich leider andere Sachen auf diesem Server nicht anbieten.
 ***
 
-## Namalsk PvE 
-* Einmaliger Teleport zur Leiche - 5000 DC
-* Ewiges Lagerfeuer für deine Base - 3000 DC
-***
-
 ## ZeroDawn PvE
 * Einmaliger Teleport zur Leiche - 5000 DC
 * 1x Waffenloadout deiner Wahl 1x Waffe + 4 Magazine + Scope (aus TeddysWeaponPack) - 20000 DC
