@@ -16,7 +16,7 @@
 * [Händler](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Händler)
 * [MMG Militär Gear](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/MMG-Klamotten)
 * [Autos](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Autos)
-* [Hunde](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Dayz-Dogs)
+* [Hunde](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Hunde)
 * [Kontaminierte Zonen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Kontaminierte-Zonen-ZeroDawn)
 * [Radioaktivität](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Radioaktivität)
 * [Custom Items](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Items-Zero-Dawn)
