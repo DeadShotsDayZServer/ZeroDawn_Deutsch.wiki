@@ -26,7 +26,7 @@
 `Slots: 40`
 `Restart: 6:00 - 12:00 - 18:00 - 00:00`
 * Raidzeiten 
-`Freitag 18 Uhr bis Sonntag 22 Uhr`
+`Freitag 17 Uhr bis Sonntag 21 Uhr`
 * [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Banov)
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Banov)
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
