@@ -85,5 +85,5 @@ Besitzt Waffen mit speziellen Tarnungen, Farben und Ausführungen, die NICHT auf
 * Magazine
 * Bajonette
 * Zielfernrohre
-* [Liste der verfügbaren Waffen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Sammlerwaffen)
+* [Waffenpreise](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Sammelwaffen)
 * [Liste der Anhänger](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Waffenanhänger) in Arbeit
