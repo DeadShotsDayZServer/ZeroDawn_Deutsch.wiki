@@ -67,18 +67,6 @@
 
 ***
 
-* Hubschrauberhändler (An- und Verkauf)
-* Gyrocopter
-* MH6
-* UH1Y
-* Zubehör
-
-Ein Helikopter kann bei einem Admin gekauft werden, frage bitte nach dem Preis. 
-Zudem kann man sich auch ein HeliPad dazu kaufen. 
-Helikopter gibt es mit dem Rang **General**
-
-***
-
 # Waffensammler (kaufen und verkaufen)
 Besitzt Waffen mit speziellen Tarnungen, Farben und Ausführungen, die NICHT auf der Karte gefunden werden können.
 * Waffen
