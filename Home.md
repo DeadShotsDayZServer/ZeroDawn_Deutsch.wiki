@@ -19,7 +19,7 @@
 * [Hunde](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Hunde)
 * [Zonen](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Zonen)
 * [eigene Gegenstände](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Eigene-Gegenstände)
-* [aktuelle Fehler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Fehler-ZeroDawn)
+* [aktuelle Fehler](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/aktuelle-Fehler)
 ***
 # Banov Enhanced
 `IP: 136.243.42.254:2402`
