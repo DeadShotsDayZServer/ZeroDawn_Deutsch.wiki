@@ -1,17 +1,17 @@
 # Kontaminierte Zonen
-## Informationen
+### Informationen
 * kontaminierte Zonen sind die mit dem grünen Nebel 
 * Heilung nur durch Kochsalzlösung + Blutbeutel oder PO-X Injektion
 
-# Schutz 
+### Schutz 
 * kompletter NBC Anzug + Maske + Filter
 
 ***
 
 # Radioaktive Zonen
-## Informationen
+### Informationen
 * Radioaktivität ist NICHT sichtbar (Helikopter Abstürze) 
 * davor Radio-Blocker nehmen oder danach mit Tetra behandeln
 
-# Schutz 
+### Schutz 
 * kompletter NBC Anzug + Maske + Filter
