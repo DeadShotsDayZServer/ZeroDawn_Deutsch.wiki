@@ -10,7 +10,7 @@
 * Munition
 * Fernrohre
 * Schalldämpfer
-* [Liste der verfügbaren Waffen](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Standardwaffen)
+* [Waffenpreise](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Standardwaffen)
 
 ### Kleidung
 * Zivil 
@@ -53,7 +53,7 @@
 * Munition
 * Fernrohre
 * Schalldämpfer
-* [Liste der verfügbaren Waffen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Schwarzmarktwaffen)
+* [Waffenpreise](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Schwarzmarktwaffen)
 
 # Schwarzmarkt-Strahlenhändler (An- und Verkauf)
 ### NBC-Kleidung (verfügbar ab Rang 6)
