@@ -10,7 +10,7 @@
 * Munition
 * Fernrohre
 * Schalldämpfer
-* [Liste der verfügbaren Waffen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Standardwaffen)
+* [Liste der verfügbaren Waffen](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Standardwaffen)
 
 ### Kleidung
 * Zivil 
