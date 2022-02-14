@@ -13,7 +13,7 @@
 * [SimpleBase](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/SimpleBase)
 * [Missionen](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Missionen)
 * [Levelsystem](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Levelsystem)
-* [Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler-Zero-Dawn)
+* [Händler](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Händler)
 * [MMG Militär Gear](https://github.com/DeadShot-Owner/ZeroDawn/wiki/MMG-Military-Gear)
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos-Zero-Dawn)
 * [Hunde](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Dayz-Dogs)
