@@ -10,7 +10,7 @@
 * [Modliste](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Mod-Liste)
 * [Regeln](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Regeln)
 * [Herstellung](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Herstellung)
-* [SimpleBase](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Simple-Base)
+* [SimpleBase](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/SimpleBase)
 * [Missionen](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Missionen-Zero-Dawn)
 * [Ränge](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Ränge-ZeroDawn)
 * [Händler](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Händler-Zero-Dawn)
