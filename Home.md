@@ -39,7 +39,7 @@
 
 # Discord
 * [Server](https://www.discord.gg/deadshots)
-* [Coins](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Coins) 
+* [Discord Coins](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Discord-Economy) 
 * [Support](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Support)
 ***
 # TeamSpeak
