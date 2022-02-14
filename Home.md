@@ -7,7 +7,7 @@
 `IP: 136.243.42.254:230`
 `Slots: 60`
 `Restart: 06:00 - 10:00 - 14:00 - 18:00 - 22:00 - 02:00`
-* [Modliste](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Modliste-Zero-Dawn)
+* [Modliste](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Mod-Liste)
 * [Regeln](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Regeln-Zero-Dawn)
 * [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
 * [SimpleBase](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Simple-Base)
