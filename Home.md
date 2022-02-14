@@ -29,7 +29,7 @@
 `Freitag 17 Uhr bis Sonntag 21 Uhr`
 * [Modliste](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/ModListe-Banov)
 * [Regeln](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Regeln-Banov)
-* [Crafting](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Crafting)
+* [Herstellung](https://github.com/DeadShotsDayZServer/ZeroDawn_Deutsch/wiki/Herstellung)
 * [Autos](https://github.com/DeadShot-Owner/ZeroDawn/wiki/Autos-Banov) 
 * [MMG Militär Gear](https://github.com/DeadShot-Owner/ZeroDawn/wiki/MMG-Military-Gear)
 * Flava Waffen (in Bearbeitung)
