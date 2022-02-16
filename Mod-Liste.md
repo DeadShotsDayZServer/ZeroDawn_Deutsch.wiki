@@ -37,3 +37,4 @@
 * Tag: 3:45 Stunden
 * Nacht: 15 Minuten
 * Discord Ingame Chat: JA 
+* Grabstein: bleibt 2 Stunden
