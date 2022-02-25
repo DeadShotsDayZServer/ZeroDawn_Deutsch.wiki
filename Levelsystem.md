@@ -37,6 +37,13 @@
 | Andere behandeln| +2500|
 
 ***
+
+# Wie kann ich meine Punkte sichern? 
+* beim Medizintrader -> Examination 
+* hier kann man seine DNS sichern, es werden alle Skillpunkte (Ruf, Stamina, Jagd) gesichert
+* können danach wieder bei Examination abgerufen werden 
+
+***
 ## Items ab Rang ... kaufbar 
 
 ### Rang 2: 
