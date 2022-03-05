@@ -1,5 +1,5 @@
 # Hier findet ihr alle Infos über DeadShots Dayz Server:
-![](https://www.deadshots.de/wp-content/uploads/2022/02/blank-1.png)
+![](https://www.deadshots.de/wp-content/uploads/2022/03/server.jpg)
 
 ## Aktuell gibt es drei verschiedene Server
 
