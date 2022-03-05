@@ -24,6 +24,7 @@ Es greifen die oben genannten Regeln, zusätzlich:
 * das Raiden einer Base ist erlaubt, sobald die Fahne am Mast sich gesenkt hat
 * wenn die Flagge ganz oben ist darf NICHT geraided werden
 * Bitte sorgt selbst dafür diverse Beweis-Fotos anzulegen, um Missverständnissen aus dem Weg zu gehen. 
+* es ist zu gewährleisten, dass Spieler von außen eure Flagge/Fahnenmast sehen können
 
 ***
 
