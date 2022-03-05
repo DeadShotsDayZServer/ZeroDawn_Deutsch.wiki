@@ -21,7 +21,9 @@ Es greifen die oben genannten Regeln, zusätzlich:
 
 ***
 ## Baseraid
-* Das Raiden einer Base ist jeden Tag erlaubt von 17 Uhr - 21 Uhr 
+* das Raiden einer Base ist erlaubt, sobald die Fahne am Mast sich gesenkt hat
+* wenn die Flagge ganz oben ist darf NICHT geraided werden
+* Bitte sorgt selbst dafür diverse Beweis-Fotos anzulegen, um Missverständnissen aus dem Weg zu gehen. 
 
 ***
 
